@@ -19,5 +19,10 @@ What factors are the predictor of fake news :
 Linguistic and Sociological: Clout, Authenticity, Emotional Tone, Analytical Thinking.
 Low-level features - words per sentence, number of pronouns.
 80 - 20 split, Linguistic features.
-SVM was the best with 87% 
+SVM was the best with 87% among Random Forest, log Regression, SVM, K -neighbours.
+Features: Word Count, Clout or experience, Positivity of Tone, Analytical thinking.
+
+Supervised Learning.
+Learn labels - fake and valid.
+High tone with more he or she - fake.
 
