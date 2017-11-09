@@ -7,7 +7,7 @@ http://sbp-brims.org/2017/videos/index.html
 
 *************Notes from the Video***********************
 
-# Automated Fake News Detection, Sbp grand data challenge, Computer fake news Article.
+# Automated Fake News Detection, Sbp grand data challenge, computer fake news Article.
 ## Kaggle - BSDetector.
 https://www.kaggle.com/mrisdal/fake-news
 ### Details:
@@ -31,26 +31,26 @@ High tone with more he or she - fake.
 
 Advanced Text:
 
-# Sumeet Kumar: Video 2. Fake news On Twitter
+# Sumeet Kumar: Video 2. Fake News On Twitter
 Ex: Hillary Clinton had an Alien baby. 
     Pope supports Trump.
 TakeAways:
-Complex data collection Strategy to identify Fake news.
-bot speed up fake news.
+* Complex data collection Strategy to identify Fake news.
+* Bots speed up fake news.
 
-##System Design used
+## System Design used
 Tweets extraction with 3 keys:
 * Geo-Coordination
 * Keywords
 * Users/Actors
 Fake news from Kaggle Dataset.
 Visualized using some features.
-## some Features of fake news:
+## Some Features of Fake News:
 * Mean a number of times a URL was shared in the fake news was more than Normal news. - scatterplot.
 * Hash Tags are similar to both fake and Proper news, not a good factor.
 
 Video 3 # Armineh Nourbakhsh - Thomson Reuters
-# key Aspects.
+# Key Aspects.
 * Identifying Eco chambers - No alternative opinion - which spreads the fake news and very vulnerable.
 * No labeled data - 
 * Dataset was Kaggle Fake news (seed data).
@@ -71,11 +71,23 @@ community and WordModel as a baseline- same dictionary and vocabulary, trained t
 Deviations with TF-IDF weights - groups of three neighboring terms.
 Dataset - BUZZFEED 60 fake stories 60 true stories. Collected tweets which shared those story.
                     Log Reg  DTree SVMLinear.
-user + domain       0.73     0.71  
+user + domain         
 user + contain
 domain + content
 
-# Detecting emotions and evocative texts:
+# Video 4: Detecting emotions and evocative texts
+* 1800 unigrams - 2 or 3 emotional sense.
+* 25000 associated emotions with them - anger, anticipation, fear, desire, and trust.
+* Age, Gender, Education attainment levels and Digital Natives.
+
+# Video 5: Towards Developing Methodology to stem Tide of Fake news - COSMOS.
+
+
+
+
+
+
+
 
 
 
