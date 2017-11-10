@@ -81,7 +81,23 @@ domain + content
 * Age, Gender, Education attainment levels and Digital Natives.
 
 # Video 5: Towards Developing Methodology to stem Tide of Fake news - COSMOS.
+## link to the Materials:
+https://drive.google.com/drive/folders/0B3cLySHAMrTIYU1heWpsR2NGblE
+## Some Techniques.
+* Image was used in different Narrative and Dates were Mismatched.
+* Contact info of Website Authors - you get redirected to the different website no match to Author.
+* Domain Names -  LIWC Tool. Domain Names - sensible words.
 
+# Video 6  Automated Linguistic Classification of Fake and Real News, presenter Grayson Cupit
+## Grayson Cupit - University of Memphis.
+Only Linguistic feature.
+Fake News - 11,568.
+Kaggle - getting Real about Fake news.
+ 
+
+# Video 7 : Exploring the content of misinformation from multiple perspectives, presenter Dian Hu
+
+# Video 8 : Framework for Understanding the Impact of Perspective on Classification of Fake News, presenter Andy Novobilski
 
 
 
